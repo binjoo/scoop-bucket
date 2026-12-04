@@ -1,5 +1,5 @@
 {
-    "version": "2.0.3",
+    "version": "2.0.4",
     "description": "Hold a key, speak, release — AI-polished text appears at your cursor in any app.",
     "homepage": "https://github.com/Open-Less/openless",
     "license": "MIT",
@@ -9,8 +9,8 @@
             "OpenLess"
         ]
     ],
-    "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-tauri/OpenLess_2.0.3_x64-setup.exe#/dl.7z",
-    "hash": "5f22b99d68115d0b9821e842abf5ac854a9b2de1300a3120150a3f3473e0599c",
+    "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_x64-setup.exe#/dl.7z",
+    "hash": "90350efce7d45c01a34b4b34f5e75e2117e71bc80d78b1c5e971f8ea79445c79",
     "installer": {
         "script": [
             "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue",
