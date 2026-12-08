@@ -1,5 +1,5 @@
 {
-    "version": "1.7.13",
+    "version": "1.8.1",
     "description": "A Windows context menu management tool with new menu monitoring",
     "homepage": "https://github.com/PLFJY/ContextMenuMgr",
     "license": "GPL-3.0",
@@ -11,16 +11,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.7.13/ContextMenuMgrPlus-1.7.13-x64-self-contained-portable.zip",
-            "hash": "4afceb74a48f12b9af89926a4d9831b73de941d865376dd4856f17eddbf7a108"
+            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.8.1/ContextMenuMgrPlus-1.8.1-x64-self-contained-portable.zip",
+            "hash": "36808b5a482a4ab9b04d9747375cee25b5a0e4b88173a8c45d942cd4ceac6176"
         },
         "32bit": {
-            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.7.13/ContextMenuMgrPlus-1.7.13-x86-self-contained-portable.zip",
-            "hash": "0d47336b66f722d53f9bf122707b91de685eb98424854fbd11e8f21a2d6eae4a"
+            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.8.1/ContextMenuMgrPlus-1.8.1-x86-self-contained-portable.zip",
+            "hash": "c04a0829c262ff0d698b2b30d57a3ec60670ae0259c592b33989f4d95ff71708"
         },
         "arm64": {
-            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.7.13/ContextMenuMgrPlus-1.7.13-arm64-self-contained-portable.zip",
-            "hash": "62c4b003543ab73787b2831beaf105d5ef88cd85458494e432ded38f904a1333"
+            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.8.1/ContextMenuMgrPlus-1.8.1-arm64-self-contained-portable.zip",
+            "hash": "504b8827a134750d5f29b455c36d5915198a95c34c69cde6d399ada9f0ab0ffb"
         }
     },
     "checkver": {

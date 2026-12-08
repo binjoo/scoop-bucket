@@ -1,5 +1,5 @@
 {
-    "version": "2.15.2",
+    "version": "2.18.1",
     "description": "JmComic Downloader",
     "homepage": "https://github.com/linshenkx/prompt-optimizer",
     "license": "MIT",
@@ -9,8 +9,8 @@
             "PromptOptimizer"
         ]
     ],
-    "url": "https://github.com/linshenkx/prompt-optimizer/releases/download/v2.15.2/PromptOptimizer-2.15.2-win-x64.zip",
-    "hash": "524aae57852341e781711da7acd1ab926ec7b70bfcc9fb2113c17d5f5ce54aa9",
+    "url": "https://github.com/linshenkx/prompt-optimizer/releases/download/v2.18.1/PromptOptimizer-2.18.1-win-x64.zip",
+    "hash": "75f422e53a24ebdc9627ae182681312d9d1125fc032d2e578795927b6fd1dc74",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/linshenkx/prompt-optimizer/releases/download/v$version/PromptOptimizer-$version-win-x64.zip"
