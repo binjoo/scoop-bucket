@@ -1,5 +1,5 @@
 {
-    "version": "1.4.0",
+    "version": "2.0.0",
     "description": "Create polished screen recordings without editing.",
     "homepage": "https://recordly.dev",
     "license": "AGPLv3",
@@ -9,8 +9,8 @@
             "Recordly"
         ]
     ],
-    "url": "https://github.com/webadderallorg/Recordly/releases/download/v1.4.0/Recordly-windows-x64.exe#/dl.7z",
-    "hash": "4ccd3916f6cc34aa3bbb8c682287ae5d34baf99dc98912f38cd57c1ac5584337",
+    "url": "https://github.com/webadderallorg/Recordly/releases/download/v2.0.0/Recordly-windows-x64.exe#/dl.7z",
+    "hash": "1f5ebfc2a6f5448f4266ebfd4c97f7f4eff14285140298b16aae9bc6519cc834",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
