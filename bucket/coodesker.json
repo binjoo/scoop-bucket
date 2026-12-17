@@ -1,12 +1,12 @@
 {
-    "version": "2.2.2.6",
+    "version": "2.2.2.7",
     "description": "自动分类整理桌面上的快捷方式、目录、图片等文件",
     "homepage": "https://www.coodesker.com/",
     "license": "EULA",
     "architecture": {
         "64bit": {
-            "url": "https://down.coodesker.com/coodesker-desktop/Coodesker-x64_2.2.2.6.exe#/dl.7z",
-            "hash": "a917839d39283de114ee37b064308d45a31075bbc1ab595f93e01d0635c52e60",
+            "url": "https://down.coodesker.com/coodesker-desktop/Coodesker-x64_2.2.2.7.exe#/dl.7z",
+            "hash": "5559f3c086a8c7f8d765007afe5a0f2f0e3704e17a067786cf7860ffaeeebc9e",
             "bin": "coodesker-x64.exe",
             "shortcuts": [
                 [
@@ -16,8 +16,8 @@
             ]
         },
         "32bit": {
-            "url": "https://down.coodesker.com/coodesker-desktop/Coodesker-x86_2.2.2.6.exe#/dl.7z",
-            "hash": "b033d6600a4d9e052db7980713910f65b30de0013b0ecbc85d5ca78171e834ad",
+            "url": "https://down.coodesker.com/coodesker-desktop/Coodesker-x86_2.2.2.7.exe#/dl.7z",
+            "hash": "89a5c79003639d14e376e385c9621072dbf6bcb92f84cb328c285bc61aaa3076",
             "bin": "coodesker.exe",
             "shortcuts": [
                 [
@@ -27,8 +27,8 @@
             ]
         },
         "arm64": {
-            "url": "https://down.coodesker.com/coodesker-desktop/Coodesker-arm64_2.2.2.6.exe#/dl.7z",
-            "hash": "3abcb18084d50f1245e9fadba49c00b4d939df53e22ad0c8407769510d7b7c5e",
+            "url": "https://down.coodesker.com/coodesker-desktop/Coodesker-arm64_2.2.2.7.exe#/dl.7z",
+            "hash": "cef1445d78f92d922208c07e2ce8996f144e114fcc49de0b2b35c83157778c59",
             "bin": "coodesker-x64.exe",
             "shortcuts": [
                 [
