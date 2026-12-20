@@ -1,5 +1,5 @@
 {
-    "version": "0.1.24",
+    "version": "0.1.25",
     "description": "High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding.",
     "homepage": "https://github.com/since2006/shell-rs",
     "license": "GPL-3.0",
@@ -10,8 +10,8 @@
         ]
     ],
     "persist": "data",
-    "url": "https://github.com/since2006/shell-rs/releases/download/v0.1.24/ShellRS-0.1.24-windows-x86_64-portable.zip",
-    "hash": "3f9a39ad946c3381018d5ad05d7e0d7c9338606b2043952d09860fc2a579c4f0",
+    "url": "https://github.com/since2006/shell-rs/releases/download/v0.1.25/ShellRS-0.1.25-windows-x86_64-portable.zip",
+    "hash": "e3ec692906554c5abf2845a2c7646a5463d4369ccc212fb53b0357bf2b6b2efb",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/since2006/shell-rs/releases/download/v$version/ShellRS-$version-windows-x86_64-portable.zip"
