@@ -1,5 +1,5 @@
 {
-    "version": "0.16.81",
+    "version": "0.16.82",
     "description": "Smart routing, automatic failover, encrypted keys.",
     "homepage": "https://github.com/tashfeenahmed/freellmapi",
     "license": "MIT",
@@ -9,8 +9,8 @@
             "FreeLLMAPI"
         ]
     ],
-    "url": "https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.81/FreeLLMAPI-0.16.81-win.zip",
-    "hash": "e3e8c2f220f8f5aaa7b5416701ab5e93deeaaf4d4901d79a0418617e25b492f7",
+    "url": "https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-win.zip",
+    "hash": "f0b8ba3526b018075b8423efb9bb63da285bedc0b92442125193f09750c2a32b",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/tashfeenahmed/freellmapi/releases/download/v$version/FreeLLMAPI-$version-win.zip"
