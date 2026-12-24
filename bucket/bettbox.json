@@ -1,5 +1,5 @@
 {
-    "version": "1.20.5",
+    "version": "1.20.6",
     "description": "Another Better Mihomo Client.",
     "homepage": "https://github.com/appshubcc/Bettbox",
     "license": "GPL-3.0",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.5/Bettbox-1.20.5-windows-amd64-compatible-portable.zip",
-            "hash": "0469a2faa3714f6046c98afa0f0d4227d692f0b82970c59dd26a8c7dca6850ef"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.6/Bettbox-1.20.6-windows-amd64-compatible-portable.zip",
+            "hash": "846ba6b497479d5426ad1748d9eece06cec32fa51da8fa3dfb0548773c1828a6"
         }
     },
     "checkver": "github",
