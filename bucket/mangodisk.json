@@ -1,5 +1,5 @@
 {
-    "version": "3.0.1",
+    "version": "3.0.3",
     "description": "Safety-first disk cleaner and disk space analyzer, with duplicate file finder, large file cleanup, app uninstaller, and startup manager.",
     "homepage": "https://github.com/harry0703/MangoDisk",
     "license": "GPL 3.0",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harry0703/MangoDisk/releases/download/v3.0.1/MangoDisk-3.0.1-windows.exe#/dl.7z",
-            "hash": "dee58e2a7fb69090eae2cd3b9fc499bf0d18967532140e79b099eeee1c0059fc",
+            "url": "https://github.com/harry0703/MangoDisk/releases/download/v3.0.3/MangoDisk-3.0.3-windows.exe#/dl.7z",
+            "hash": "2f16df913ffab09e5ba326d1f95fe3b5bd3f80932d284cf88a35718078a94f06",
             "installer": {
                 "script": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue"
             }

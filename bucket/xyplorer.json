@@ -1,5 +1,5 @@
 {
-    "version": "28.50.0900",
+    "version": "28.60.0100",
     "description": "XYplorer is a fast, light, portable file manager.",
     "homepage": "https://www.xyplorer.com",
     "license": "EULA",
@@ -10,8 +10,8 @@
         ]
     ],
     "persist": "Data",
-    "url": "https://www.xyplorer.com/free-zer/28.50/xyplorer64_full_noinstall.zip",
-    "hash": "0a46bcc088bb94fb121fbea58ea4d1c74d65a02a5d81bd650f1a0b8e2caa2895",
+    "url": "https://www.xyplorer.com/free-zer/28.60/xyplorer64_full_noinstall.zip",
+    "hash": "a95713d639f4475e29bd2367f0cfcf0d5fdb7ffb91273106aa28d3b109693238",
     "checkver": {
         "url": "https://www.xyplorer.com/freezer.php",
         "regex": "<ul class=\"waznu\">\\s*<li><a href=\"\\?ver=[^\"]+\"><b>((\\d+\\.\\d+)\\.\\d+)<\\/b>"
