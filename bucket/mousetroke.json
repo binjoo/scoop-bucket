@@ -1,5 +1,5 @@
 {
-    "version": "0.4.14",
+    "version": "0.4.15",
     "description": "Free, open-source mouse gestures for Windows: hold right-click and draw, hot corners, 50+ built-in gestures, ~19 MB RAM.",
     "homepage": "https://github.com/eiaao/mousetroke",
     "license": "MIT",
@@ -13,8 +13,8 @@
         "data",
         "mousetroke.ini"
     ],
-    "url": "https://github.com/eiaao/mousetroke/releases/download/v0.4.14/mousetroke-portable.zip",
-    "hash": "38f4df110ba058473f3abd2ee81a63132e62a82db91ecaaa910d7e60f48705d5",
+    "url": "https://github.com/eiaao/mousetroke/releases/download/v0.4.15/mousetroke-portable.zip",
+    "hash": "119bcaded265b6b80bb6995f9f75791bd7c32b98cc201306586e47e8316dc6bb",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/eiaao/mousetroke/releases/download/v$version/mousetroke-portable.zip"
