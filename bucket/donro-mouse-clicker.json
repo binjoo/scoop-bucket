@@ -1,5 +1,5 @@
 {
-    "version": "26.12.26.0",
+    "version": "26.12.28.1",
     "description": "tiny Win32 auto mouse clicker",
     "homepage": "https://github.com/binjoo/donro-mouse-clicker",
     "license": "MIT",
@@ -13,12 +13,12 @@
     "persist": "data",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/binjoo/donro-mouse-clicker/releases/download/v26.12.26.0/DonroMouseClicker-x64.exe#/DonroMouseClicker.exe",
-            "hash": "f7fd474ac2e24bec5b61bce529a967aef574918a9523518c61ad794432cacdcc"
+            "url": "https://github.com/binjoo/donro-mouse-clicker/releases/download/v26.12.28.1/DonroMouseClicker-x64.exe#/DonroMouseClicker.exe",
+            "hash": "e5c993838e94c7d323f5db286933aa4c22690aa09b6b9635c500fe83b0289fe7"
         },
         "32bit": {
-            "url": "https://github.com/binjoo/donro-mouse-clicker/releases/download/v26.12.26.0/DonroMouseClicker-x86.exe#/DonroMouseClicker.exe",
-            "hash": "3e24b85a538e43e4811d11cee4dcf996093a0bdfeafbf5bb0efa10d6d3b35db8"
+            "url": "https://github.com/binjoo/donro-mouse-clicker/releases/download/v26.12.28.1/DonroMouseClicker-x86.exe#/DonroMouseClicker.exe",
+            "hash": "bc4c69d8bf59947e7d870483e8039c8bf3ec7db89fffc2b4420d82bc670f74e6"
         }
     },
     "checkver": "github",
