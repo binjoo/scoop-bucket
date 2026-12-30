@@ -1,0 +1,22 @@
+{
+    "version": "2.20.1",
+    "description": "A free, minimalist, lightweight, and high-performance C-drive cleanup tool.",
+    "homepage": "https://github.com/Chunyu33/light-c",
+    "license": "MIT",
+    "shortcuts": [
+        [
+            "LightC.exe",
+            "LightC"
+        ]
+    ],
+    "persist": [
+        "data",
+        "config"
+    ],
+    "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.1/LightC_portable_x64_v2.20.1.zip",
+    "hash": "e705e9b2b0e02f25e1df0ec161314169e0ac5bae8f99e1cc79538241c4006740",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/Chunyu33/light-c/releases/download/v$version/LightC_portable_x64_v$version.zip"
+    }
+}
