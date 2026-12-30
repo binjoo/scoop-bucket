@@ -10,9 +10,7 @@
             "丹若鼠标自动点击器"
         ]
     ],
-    "persist": [
-        "data"
-    ],
+    "persist": "data",
     "architecture": {
         "64bit": {
             "url": "https://github.com/binjoo/donro-mouse-clicker/releases/download/v26.12.26.0/DonroMouseClicker-x64.exe#/DonroMouseClicker.exe",
