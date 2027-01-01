@@ -1,6 +1,6 @@
 {
-    "version": "0.3.0",
-    "description": "Fast, minimalist GPU-accelerated image viewer.",
+    "version": "0.3.1",
+    "description": "ast, minimalist GPU-accelerated image viewer.",
     "homepage": "https://github.com/pandaJS404/ViewRS",
     "license": "MIT",
     "shortcuts": [
@@ -9,9 +9,8 @@
             "ViewRS"
         ]
     ],
-    "url": "https://github.com/pandaJS404/ViewRS/releases/download/v0.3.0/ViewRS-v0.3.0-windows-x64.zip",
-    "hash": "1b495b39d5e7e943b5ae8d136ddff89a505977fbea26b02c33785bb6376833b3",
-    "extract_dir": "ViewRS-v0.3.0-windows-x64",
+    "url": "https://github.com/pandaJS404/ViewRS/releases/download/v0.3.1/ViewRS-v0.3.1-windows-x64.zip",
+    "hash": "e2ff8bc67ab59fbad1f4573460fc5b1a967572fff710e6a7e9a50e0928e64c8f",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/pandaJS404/ViewRS/releases/download/v$version/ViewRS-v$version-windows-x64.zip",
