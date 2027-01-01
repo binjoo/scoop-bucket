@@ -10,6 +10,7 @@
         ]
     ],
     "url": "https://github.com/pandaJS404/ViewRS/releases/download/v0.3.1/ViewRS-v0.3.1-windows-x64.zip",
+    "extract_dir": "ViewRS-v0.3.1-windows-x64",
     "hash": "e2ff8bc67ab59fbad1f4573460fc5b1a967572fff710e6a7e9a50e0928e64c8f",
     "checkver": "github",
     "autoupdate": {
